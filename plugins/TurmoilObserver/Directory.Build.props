@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <GameDir>$(MSBuildThisFileDirectory)..\..\game\Turmoil</GameDir>
+    <ManagedDir>$(GameDir)\Turmoil_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(GameDir)\BepInEx\core</BepInExCoreDir>
+    <PluginOutDir>$(GameDir)\BepInEx\plugins</PluginOutDir>
+  </PropertyGroup>
+</Project>

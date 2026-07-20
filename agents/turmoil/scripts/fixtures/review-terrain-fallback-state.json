@@ -1,0 +1,33 @@
+{
+  "values": {
+    "reviewTerrain": {
+      "encoding": "postgame-panel-rect-v1",
+      "rangeFormat": "[uStart,vStart,uEnd,vEnd] inclusive",
+      "grid": {
+        "uSize": 3,
+        "vSize": 2,
+        "cellSize": 17,
+        "originX": -25.5,
+        "originDepth": 0,
+        "panelCenterOffsets": {
+          "top": [0.5, 0.17],
+          "left": [0.17, 0.5],
+          "right": [0.83, 0.5],
+          "bottom": [0.5, 0.83]
+        }
+      },
+      "exploredBeforeReveal": {},
+      "beforeRevealExact": false,
+      "allRevealed": true,
+      "features": {},
+      "stats": {
+        "totalPanels": 24,
+        "exploredBeforeRevealPanels": 0,
+        "exploredBeforeRevealRanges": 0,
+        "finalFeaturePanels": 0,
+        "finalFeatureRanges": 0,
+        "valid": true
+      }
+    }
+  }
+}

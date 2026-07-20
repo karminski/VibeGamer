@@ -1,0 +1,51 @@
+{
+  "values": {
+    "reviewTerrain": {
+      "encoding": "postgame-panel-rect-v1",
+      "rangeFormat": "[uStart,vStart,uEnd,vEnd] inclusive",
+      "grid": {
+        "uSize": 3,
+        "vSize": 2,
+        "cellSize": 17,
+        "originX": -25.5,
+        "originDepth": 0,
+        "panelCenterOffsets": {
+          "top": [0.5, 0.17],
+          "left": [0.17, 0.5],
+          "right": [0.83, 0.5],
+          "bottom": [0.5, 0.83]
+        }
+      },
+      "exploredBeforeReveal": {
+        "top": [[0, 0, 2, 0]],
+        "left": [[1, 1, 1, 1]]
+      },
+      "beforeRevealExact": true,
+      "allRevealed": true,
+      "features": {
+        "oil": {
+          "bottom": [[0, 1, 0, 1]]
+        },
+        "oil_edge": {
+          "E": {
+            "top": [[2, 0, 2, 0]]
+          }
+        },
+        "rock": {
+          "top": [[2, 0, 2, 0]]
+        },
+        "destroyed_rock": {
+          "right": [[1, 1, 1, 1]]
+        }
+      },
+      "stats": {
+        "totalPanels": 24,
+        "exploredBeforeRevealPanels": 4,
+        "exploredBeforeRevealRanges": 2,
+        "finalFeaturePanels": 4,
+        "finalFeatureRanges": 4,
+        "valid": true
+      }
+    }
+  }
+}

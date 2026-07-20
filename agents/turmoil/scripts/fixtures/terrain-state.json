@@ -1,0 +1,46 @@
+{
+  "values": {
+    "field": {
+      "terrain": {
+        "encoding": "panel-rect-v1",
+        "rangeFormat": "[uStart,vStart,uEnd,vEnd] inclusive",
+        "grid": {
+          "uSize": 3,
+          "vSize": 2,
+          "cellSize": 17,
+          "originX": -25.5,
+          "originDepth": 0,
+          "panelCenterOffsets": {
+            "top": [0.5, 0.17],
+            "left": [0.17, 0.5],
+            "right": [0.83, 0.5],
+            "bottom": [0.5, 0.83]
+          }
+        },
+        "explored": {
+          "top": [[0, 0, 2, 0]],
+          "left": [[1, 1, 1, 1]]
+        },
+        "features": {
+          "oil": {
+            "top": [[1, 0, 1, 0]]
+          },
+          "oil_edge": {
+            "E": {
+              "top": [[2, 0, 2, 0]]
+            }
+          },
+          "rock": {
+            "left": [[1, 1, 1, 1]]
+          }
+        },
+        "stats": {
+          "exploredPanels": 4,
+          "featurePanels": 3,
+          "rangeCount": 5,
+          "valid": true
+        }
+      }
+    }
+  }
+}

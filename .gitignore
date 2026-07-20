@@ -1,0 +1,64 @@
+# --- Secrets / local env ---
+env/.env
+env/.env.*
+!env/.env.example
+!env/.env.example.zh
+
+# --- Node / TypeScript ---
+node_modules/
+**/node_modules/
+agents/**/dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+
+# --- Agent runtime: logs ---
+agents/*/logs/*
+!agents/*/logs/PLACEHOLDER.md
+
+# --- Agent runtime: memory ---
+agents/*/memory/*
+!agents/*/memory/PLACEHOLDER.md
+!agents/*/memory/sessions/
+agents/*/memory/sessions/*
+!agents/*/memory/sessions/PLACEHOLDER.md
+
+# --- Game install (Turmoil + BepInEx runtime) ---
+# Keep the folder; put a local game copy under game/Turmoil/ (see PLACEHOLDER).
+game/*
+!game/PLACEHOLDER.md
+
+# --- Upstream refs (BepInEx package archives, large) ---
+refs/*
+!refs/PLACEHOLDER.md
+
+# --- Plugin build outputs ---
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# --- Decompiler / temp dumps ---
+**/_decomp/
+
+# --- OS / IDE / editor noise ---
+.cursorindexingignore
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vs/
+*.swp
+*~
+.specstory/
+docs/plans/
+docs/adr/
+docs/sample-data/
+DOCUMENTS/
+
+# --- Misc logs & caches ---
+*.log
+*.tmp
+*.temp
+.cache/

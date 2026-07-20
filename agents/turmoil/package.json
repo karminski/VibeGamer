@@ -1,0 +1,47 @@
+{
+  "name": "@vibegamer/turmoil-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts",
+    "autoplay": "tsx src/orchestrator.ts",
+    "verify:terrain": "tsx scripts/verify-terrain.ts",
+    "verify:review-terrain": "tsx scripts/verify-terrain.ts scripts/fixtures/review-terrain-state.json && tsx scripts/verify-terrain.ts scripts/fixtures/review-terrain-fallback-state.json",
+    "verify:validation": "tsx scripts/verify-validation.ts",
+    "verify:seed": "tsx scripts/verify-seed.ts",
+    "verify:seed-mode": "tsx scripts/verify-seed-mode.ts",
+    "verify:ledger": "tsx scripts/verify-ledger.ts",
+    "verify:scattered-field": "tsx scripts/verify-scattered-field.ts",
+    "verify:review-context": "tsx scripts/verify-review-context.ts",
+    "verify:dedupe": "tsx scripts/verify-dedupe.ts",
+    "verify:retry-policy": "tsx scripts/verify-retry-policy.ts",
+    "verify:cross-seed": "tsx scripts/verify-cross-seed.ts",
+    "verify:batch-review": "tsx scripts/verify-batch-review.ts",
+    "verify:batch-queue": "tsx scripts/verify-batch-queue.ts",
+    "verify:background-compress": "tsx scripts/verify-background-compress.ts",
+    "verify:tips": "tsx scripts/verify-tips.ts",
+    "verify:p1": "tsx scripts/verify-p1.ts",
+    "verify:p2": "tsx scripts/verify-p2.ts",
+    "skillopt:offline": "tsx scripts/skillopt-offline.ts",
+    "memory:verify": "tsx scripts/replay-memory.ts",
+    "memory:reanalyze": "tsx scripts/reanalyze-memory.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "asciichart": "^1.5.25",
+    "dotenv": "^16.4.7",
+    "js-tiktoken": "^1.0.21",
+    "openai": "^4.86.2"
+  },
+  "devDependencies": {
+    "@types/asciichart": "^1.5.8",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

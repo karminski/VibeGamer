@@ -1,0 +1,27 @@
+{
+  "hypothesisId": "h_20260716_364527",
+  "baseline": {
+    "values": {
+      "excerpt": {
+        "profit": 27530,
+        "income": 37669.7,
+        "spendings": 7762.06,
+        "spillageFine": 4377.43,
+        "oilDepletedBonus": 1000,
+        "allOilSoldBonus": 1000
+      }
+    }
+  },
+  "retest": {
+    "values": {
+      "excerpt": {
+        "profit": 10093,
+        "income": 31537.14,
+        "spendings": 6644.96,
+        "spillageFine": 14798.36,
+        "oilDepletedBonus": 0,
+        "allOilSoldBonus": 0
+      }
+    }
+  }
+}
